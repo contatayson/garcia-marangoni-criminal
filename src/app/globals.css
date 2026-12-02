@@ -22,25 +22,25 @@
 }
 
 :root {
-  /* LP Criminal: vinho + creme, com vermelho de urgência nos botões de ação (pedido do cliente). */
-  --primary: #8B1E2D;
+  /* LP Criminal: azul + branco da identidade Garcia & Marangoni; vermelho só em detalhes e urgência (botões de plantão, destaques). */
+  --primary: #013A9A;
   --primary-foreground: #FFFFFF;
   --radius: 0.65rem;
   --background: #FFFFFF;
-  --foreground: #22090E;
-  --card: #F7F1EA;
-  --card-foreground: #22090E;
+  --foreground: #020303;
+  --card: #F4F6FA;
+  --card-foreground: #020303;
   --secondary: #EF4444;
   --secondary-foreground: #FFFFFF;
   --muted: #D6D6D6;
-  --muted-foreground: #0B0B0C;
-  --accent: #8B1E2D;
+  --muted-foreground: #020303;
+  --accent: #013A9A;
   --accent-foreground: #FFFFFF;
   --destructive: #DC2626;
   --destructive-foreground: #FFFFFF;
   --border: #E5E7EB;
   --input: #F3F4F6;
-  --ring: #8B1E2D;
+  --ring: #013A9A;
 }
 
 @layer base {
@@ -62,9 +62,9 @@
 
 /* Destaque do formulário ao chegar nele por um botão "Agendar" */
 @keyframes form-arrive {
-  0%   { transform: scale(1);     box-shadow: 0 0 0 0 rgb(139 30 45 / 0); }
-  30%  { transform: scale(1.025); box-shadow: 0 0 0 8px rgb(139 30 45 / 0.55), 0 0 40px 8px rgb(239 68 68 / 0.35); }
-  100% { transform: scale(1);     box-shadow: 0 0 0 0 rgb(139 30 45 / 0); }
+  0%   { transform: scale(1);     box-shadow: 0 0 0 0 rgb(1 58 154 / 0); }
+  30%  { transform: scale(1.025); box-shadow: 0 0 0 8px rgb(1 58 154 / 0.55), 0 0 40px 8px rgb(239 68 68 / 0.35); }
+  100% { transform: scale(1);     box-shadow: 0 0 0 0 rgb(1 58 154 / 0); }
 }
 
 .form-arrive {
