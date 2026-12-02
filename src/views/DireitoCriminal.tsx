@@ -153,7 +153,7 @@ function Dial24h() {
   const ticks = Array.from({ length: 24 }, (_, i) => i)
   return (
     <svg viewBox="0 0 240 240" className="w-56 h-56 sm:w-64 sm:h-64" role="img" aria-label="Prazo de 24 horas para a audiência de custódia">
-      <circle cx="120" cy="120" r="108" fill="#FFFFFF" stroke="#8B1E2D" strokeWidth="8" />
+      <circle cx="120" cy="120" r="108" fill="#FFFFFF" stroke="#013A9A" strokeWidth="8" />
       {ticks.map(i => {
         const a = (i / 24) * Math.PI * 2
         const major = i % 6 === 0
@@ -163,15 +163,15 @@ function Dial24h() {
             key={i}
             x1={120 + Math.sin(a) * r1} y1={120 - Math.cos(a) * r1}
             x2={120 + Math.sin(a) * 98} y2={120 - Math.cos(a) * 98}
-            stroke={major ? '#8B1E2D' : '#E02424'} strokeOpacity={major ? 1 : 0.45}
+            stroke={major ? '#013A9A' : '#E02424'} strokeOpacity={major ? 1 : 0.45}
             strokeWidth={major ? 3 : 1.5} strokeLinecap="round"
           />
         )
       })}
       <circle cx="120" cy="12" r="7" fill="#E02424" />
-      <text x="120" y="128" textAnchor="middle" fontSize="54" fontWeight="700" fill="#22090E" style={{ fontFamily: 'var(--font-heading, serif)' }}>24h</text>
-      <text x="120" y="152" textAnchor="middle" fontSize="11" fill="#22090E" fillOpacity="0.6">prazo da audiência</text>
-      <text x="120" y="166" textAnchor="middle" fontSize="11" fill="#22090E" fillOpacity="0.6">de custódia</text>
+      <text x="120" y="128" textAnchor="middle" fontSize="54" fontWeight="700" fill="#020303" style={{ fontFamily: 'var(--font-heading, serif)' }}>24h</text>
+      <text x="120" y="152" textAnchor="middle" fontSize="11" fill="#020303" fillOpacity="0.6">prazo da audiência</text>
+      <text x="120" y="166" textAnchor="middle" fontSize="11" fill="#020303" fillOpacity="0.6">de custódia</text>
     </svg>
   )
 }
@@ -218,9 +218,9 @@ export default function DireitoCriminal() {
   useFormScrollTransition()
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#FBF8F4] text-foreground">
+    <div className="min-h-screen flex flex-col bg-[#FFFFFF] text-foreground">
       {/* HEADER */}
-      <header className="sticky top-0 z-40 w-full bg-[#4A121C]/95 backdrop-blur border-b border-white/10">
+      <header className="sticky top-0 z-40 w-full bg-[#012A70]/95 backdrop-blur border-b border-white/10">
         <div className="container flex items-center justify-between h-16 sm:h-20 gap-4">
           <a href="/" aria-label="Página inicial" className="flex items-center shrink-0">
             <img src="/images/logo-garcia-marangoni.png" alt="Garcia & Marangoni Advocacia" className="h-9 sm:h-12 w-auto brightness-0 invert" />
@@ -240,7 +240,7 @@ export default function DireitoCriminal() {
       </header>
 
       {/* HERO */}
-      <section className="relative overflow-hidden text-white bg-[radial-gradient(ellipse_at_top_left,#7A1E2C_0%,#4A121C_55%,#2A0A10_100%)]">
+      <section className="relative overflow-hidden text-white bg-[radial-gradient(ellipse_at_top_left,#0A4BB8_0%,#013A9A_55%,#011E52_100%)]">
         <div className="container relative pt-10 pb-8 md:pt-16">
           <div className="grid md:grid-cols-[1.15fr_1fr] gap-10 items-end">
             <div className="md:pb-10">
@@ -261,7 +261,7 @@ export default function DireitoCriminal() {
               <div className="aspect-[4/5] overflow-hidden rounded-t-full border border-white/15 bg-[#8a8d92]">
                 <img src="/images/hero-socios-serio.jpg" alt="Os advogados Tayson Garcia e Lucier Marangoni" className="w-full h-full object-cover object-[center_20%]" />
               </div>
-              <div className="absolute -left-3 sm:-left-8 bottom-8 rounded-lg bg-[#FBF8F4] px-4 py-3 text-foreground shadow-xl">
+              <div className="absolute -left-3 sm:-left-8 bottom-8 rounded-lg bg-[#FFFFFF] px-4 py-3 text-foreground shadow-xl">
                 <p className="font-bold leading-tight" style={{ fontFamily: 'inherit' }}>Tayson Garcia &amp; Lucier Marangoni</p>
                 <p className="text-xs text-foreground/60">OAB/ES 43.094 · 43.165</p>
               </div>
@@ -275,7 +275,7 @@ export default function DireitoCriminal() {
               <span aria-hidden className="hidden sm:block absolute left-0 right-0 top-[5px] h-px bg-white/20" />
               {FASES.map(f => (
                 <li key={f} className="relative flex flex-col gap-2 text-sm text-white/85">
-                  <span className={`h-3 w-3 rounded-full border-2 ${f === 'Custódia' ? 'border-[#FF6B6B] bg-[#FF6B6B]' : 'border-white/60 bg-[#4A121C]'}`} />
+                  <span className={`h-3 w-3 rounded-full border-2 ${f === 'Custódia' ? 'border-[#FF6B6B] bg-[#FF6B6B]' : 'border-white/60 bg-[#012A70]'}`} />
                   {f}
                 </li>
               ))}
@@ -329,7 +329,7 @@ export default function DireitoCriminal() {
       </section>
 
       {/* ÁREAS DE ATUAÇÃO */}
-      <section id="atuacao" className="scroll-mt-20 py-16 md:py-20 bg-[#F3EBE2]">
+      <section id="atuacao" className="scroll-mt-20 py-16 md:py-20 bg-[#EEF3FA]">
         <div className="container">
           <h2 className="text-3xl md:text-4xl font-bold mb-2">Áreas de atuação</h2>
           <p className="text-foreground/60 mb-8">Escolha o tipo de caso e fale direto com o advogado.</p>
@@ -346,7 +346,7 @@ export default function DireitoCriminal() {
             <span aria-hidden className="hidden md:block absolute left-4 right-0 top-4 h-px bg-primary/30" />
             {PASSOS.map((p, i) => (
               <li key={p.title} className="relative">
-                <span className="relative flex h-8 w-8 items-center justify-center rounded-full bg-primary text-sm font-bold text-white ring-4 ring-[#FBF8F4] mb-4">{i + 1}</span>
+                <span className="relative flex h-8 w-8 items-center justify-center rounded-full bg-primary text-sm font-bold text-white ring-4 ring-[#FFFFFF] mb-4">{i + 1}</span>
                 <h3 className="font-bold mb-1" style={{ fontFamily: 'inherit' }}>{p.title}</h3>
                 <p className="text-sm text-foreground/65">{p.text}</p>
               </li>
@@ -356,13 +356,13 @@ export default function DireitoCriminal() {
       </section>
 
       {/* SÓCIOS */}
-      <section id="sobre" className="scroll-mt-20 py-16 md:py-20 bg-[#F3EBE2]">
+      <section id="sobre" className="scroll-mt-20 py-16 md:py-20 bg-[#EEF3FA]">
         <div className="container grid md:grid-cols-2 gap-10 md:gap-16 items-center">
           <div className="grid grid-cols-2 gap-4">
             {SOCIOS.map(s => (
               <figure key={s.nome} className="relative overflow-hidden rounded-xl">
                 <img src={s.foto} alt={s.nome} loading="lazy" className="w-full aspect-[4/5] object-cover object-top" />
-                <figcaption className="absolute inset-x-0 bottom-0 p-3 pt-12 bg-gradient-to-t from-[#22090E] via-[#22090E]/70 to-transparent text-white">
+                <figcaption className="absolute inset-x-0 bottom-0 p-3 pt-12 bg-gradient-to-t from-[#011E52] via-[#011E52]/70 to-transparent text-white">
                   <p className="text-sm sm:text-base font-bold">{s.nome}</p>
                   <p className="text-[10px] sm:text-xs tracking-wider text-white/75">{s.oab}</p>
                 </figcaption>
@@ -408,7 +408,7 @@ export default function DireitoCriminal() {
       </section>
 
       {/* CONTATO */}
-      <section id="contato" className="scroll-mt-20 py-16 md:py-20 text-white bg-[radial-gradient(ellipse_at_top_left,#7A1E2C_0%,#4A121C_55%,#2A0A10_100%)]">
+      <section id="contato" className="scroll-mt-20 py-16 md:py-20 text-white bg-[radial-gradient(ellipse_at_top_left,#0A4BB8_0%,#013A9A_55%,#011E52_100%)]">
         <div className="container grid md:grid-cols-2 gap-12 items-start">
           <div>
             <h2 className="text-4xl md:text-5xl font-bold leading-tight mb-4">Não enfrente isso sozinho.</h2>
@@ -438,7 +438,7 @@ export default function DireitoCriminal() {
       </section>
 
       {/* FOOTER */}
-      <footer className="bg-[#1A0609] text-white py-10 pb-24 sm:pb-10">
+      <footer className="bg-[#010F2B] text-white py-10 pb-24 sm:pb-10">
         <div className="container flex flex-col md:flex-row items-center justify-between gap-6">
           <img src="/images/logo-garcia-marangoni.png" alt="Garcia & Marangoni Advocacia" className="h-10 w-auto brightness-0 invert" />
           <div className="flex flex-col sm:flex-row items-center gap-4 text-sm text-white/70">
