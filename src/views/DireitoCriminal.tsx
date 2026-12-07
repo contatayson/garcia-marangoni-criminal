@@ -10,13 +10,12 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from '@/components/ui/accordion'
-import { ArrowRight, Mail, MapPin, ShieldAlert, Lock, Clock } from 'lucide-react'
+import { ArrowRight, Mail, MapPin, Lock, Clock } from 'lucide-react'
 
 const MAIN_SITE = 'https://garciamarangoni.adv.br'
 const wa = (text: string) => `https://wa.me/${PHONE}?text=${encodeURIComponent(text)}`
 const WHATSAPP_HREF = wa(MESSAGE)
 const WHATSAPP_PRESO = wa('Urgente: um familiar foi preso agora e preciso de um advogado criminalista.')
-const PHONE_LABEL = '(27) 99891-1791'
 const EMAIL = 'garciamarangoni.adv@gmail.com'
 const ENDERECO = 'Edifício Essencial Escritórios, Av. Eldes Scherrer Souza, 2230, Colina de Laranjeiras, Serra/ES'
 const MAPA_HREF = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('Av. Eldes Scherrer Souza, 2230, Serra - ES, 29167-080')}`
@@ -428,12 +427,6 @@ export default function DireitoCriminal() {
           <div id="formulario" className="scroll-mt-24 bg-card text-foreground rounded-xl p-6 sm:p-8 w-full max-w-md md:justify-self-end">
             <LeadForm />
           </div>
-        </div>
-        <div className="container mt-10">
-          <p className="flex items-start gap-2 rounded-lg border border-white/15 bg-black/20 px-4 py-3 text-sm text-white/80">
-            <ShieldAlert size={18} className="shrink-0 text-[#FF6B6B] mt-0.5" />
-            <span><strong className="text-white">Atenção a golpes:</strong> nosso WhatsApp oficial é {PHONE_LABEL}. Nunca pedimos pagamento por outro número.</span>
-          </p>
         </div>
       </section>
 

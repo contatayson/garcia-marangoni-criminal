@@ -6,7 +6,6 @@ import { WhatsAppIcon, PHONE, MESSAGE } from '@/components/WhatsAppFloatingButto
 
 // Número para ligação (hoje o mesmo do WhatsApp)
 export const CALL_PHONE = PHONE
-const CALL_LABEL = '(27) 99891-1791'
 const WHATSAPP_HREF = `https://wa.me/${PHONE}?text=${encodeURIComponent(MESSAGE)}`
 
 // Hora de Brasília, atualizada a cada segundo. Começa vazia para não divergir do HTML do servidor.
@@ -59,7 +58,7 @@ export default function UrgencyTotem({ className = '' }: { className?: string })
           className="inline-flex flex-1 items-center justify-center gap-2.5 rounded-lg bg-[#E02424] px-6 py-4 text-base font-semibold text-white shadow-lg shadow-[#E02424]/30 transition-all hover:bg-[#c81e1e] hover:shadow-xl"
         >
           <Phone size={18} className="shrink-0" />
-          Ligar {CALL_LABEL}
+          Ligar
         </a>
       </div>
     </div>
